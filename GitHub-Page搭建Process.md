@@ -16,6 +16,6 @@
 
 网上教程诸多，不再重复造轮子，贴出几篇文章，供参考：
 
-[Github Pages加Jekyll](https://segmentfault.com/a/1190000015278757)
-[GithubPage加Jekyll](https://mojotv.cn/2019/07/13/install-jekyll-in-windows10)
-[GithubPage加Jekyll](https://achuan.io/2019-03-29-Jekyll-installation.html)
+* [Github Pages加Jekyll](https://segmentfault.com/a/1190000015278757)
+* [GithubPage加Jekyll](https://mojotv.cn/2019/07/13/install-jekyll-in-windows10)
+* [GithubPage加Jekyll](https://achuan.io/2019-03-29-Jekyll-installation.html)
